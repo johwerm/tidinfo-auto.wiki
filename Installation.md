@@ -9,4 +9,5 @@ To install:
 4. Open [TidInfo](https://tidinfo.got.volvo.net/RestClientWEB/#) (or refresh if already open)
 
 5. In TidInfo, click 'Jag var här' if you have completed a full work week.
+
    The times 0800-1642 will be filled out Mon-Fri, saved and approved in one click.
